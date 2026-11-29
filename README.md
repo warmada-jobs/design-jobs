@@ -1,10 +1,10 @@
 # US Design Jobs
 
-Open design roles at US employers: 62 design roles at 52 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=design).** Last updated 2026-11-28.
+Open design roles at US employers: 65 design roles at 54 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=design).** Last updated 2026-11-29.
 
-All 62 are listed below. Browse the newest on [warmada.com/jobs/design](https://warmada.com/jobs/design?utm_source=github&utm_medium=list&utm_campaign=design).
+All 65 are listed below. Browse the newest on [warmada.com/jobs/design](https://warmada.com/jobs/design?utm_source=github&utm_medium=list&utm_campaign=design).
 
-**By city:** New York (13) · San Francisco (14) · Seattle (1) · Boston (1) · Denver (1) · Atlanta (1) · Remote (15) · Elsewhere in the US (16)
+**By city:** New York (13) · San Francisco (14) · Seattle (1) · Boston (1) · Denver (1) · Atlanta (1) · Dallas (1) · Remote (17) · Elsewhere in the US (16)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a design role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -71,10 +71,18 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [PrizePicks](https://warmada.com/companies/prizepicks?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer | Atlanta, GA preferred, Remote | Nov 23 | [Apply](http://prizepicks.com/position?gh_jid=8046063003) · [Find the hiring manager](https://warmada.com/job/prizepicks-senior-product-designer-cc3e5b69-5053-4795-981d-bae9f5edd000?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## Remote (15)
+## Dallas (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=design) | Interior Designer - Entry Level | Dallas, TX | Nov 28 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) · [Find the hiring manager](https://warmada.com/job/cannondesign-interior-designer-entry-level-bd21672c-7fd1-4b0d-8b57-0178d8bfcc3f?utm_source=github&utm_medium=list&utm_campaign=design) |
+
+## Remote (17)
+
+| Company | Role | Location | Posted | Links |
+| --- | --- | --- | --- | --- |
+| [Coinbase](https://warmada.com/companies/coinbase?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer | Remote - USA | Nov 28 | [Apply](https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169) · [Find the hiring manager](https://warmada.com/job/coinbase-senior-product-designer-36a6df2a-6410-4607-910e-cb1b7be4f93e?utm_source=github&utm_medium=list&utm_campaign=design) |
+| WellTheory | Senior Product Designer | Remote - US | Nov 25 | [Apply](https://jobs.ashbyhq.com/welltheory/37de8ad0-ef2a-4ed7-860c-e54ee15d2033) · [Find the hiring manager](https://warmada.com/job/welltheory-senior-product-designer-46762bdf-07a9-4d2a-ab03-6100c5221bc8?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Discord](https://warmada.com/companies/discord?utm_source=github&utm_medium=list&utm_campaign=design) | Director of User Experience (UX) Research | Remote (U.S.) | Nov 25 | [Apply](https://job-boards.greenhouse.io/discord/jobs/8871293002) · [Find the hiring manager](https://warmada.com/job/discord-director-of-user-experience-ux-research-73a5287a-d541-4b9e-a22e-bb2407fcbe2d?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Upstart](https://warmada.com/companies/upstart?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer, Growth | United States \| Remote | Nov 24 | [Apply](https://careers.upstart.com/jobs?gh_jid=8415529) · [Find the hiring manager](https://warmada.com/job/upstart-senior-product-designer-growth-cb66685b-7b56-44b4-827d-4e1c7a8ca081?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Rula](https://warmada.com/companies/rula?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer - Patient Matching | Remote - United States | Nov 23 | [Apply](https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f) · [Find the hiring manager](https://warmada.com/job/rula-senior-product-designer-patient-matching-c2f951c2-64b0-4018-a9a4-5ecf4ecbbdf5?utm_source=github&utm_medium=list&utm_campaign=design) |
