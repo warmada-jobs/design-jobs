@@ -1,16 +1,16 @@
 # US Design Jobs
 
-Open design roles at US employers: 60 design roles at 48 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=design).** Last updated 2026-12-06.
+Open design roles at US employers: 54 design roles at 43 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=design).** Last updated 2026-12-07.
 
-All 60 are listed below. Browse the newest on [warmada.com/jobs/design](https://warmada.com/jobs/design?utm_source=github&utm_medium=list&utm_campaign=design).
+All 54 are listed below. Browse the newest on [warmada.com/jobs/design](https://warmada.com/jobs/design?utm_source=github&utm_medium=list&utm_campaign=design).
 
-**By city:** New York (20) · San Francisco (10) · Seattle (1) · Boston (3) · Chicago (1) · Los Angeles (2) · Atlanta (1) · Dallas (2) · Remote (10) · Elsewhere in the US (10)
+**By city:** New York (18) · San Francisco (10) · Boston (3) · Chicago (1) · Los Angeles (2) · Dallas (2) · Remote (9) · Elsewhere in the US (9)
 
-**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a design role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
+**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a design role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (20)
+## New York (18)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -32,8 +32,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Asana](https://warmada.com/companies/asana?utm_source=github&utm_medium=list&utm_campaign=design) | Staff Product Designer | New York City | Nov 25 | [Apply](https://www.asana.com/jobs/apply/8369137?gh_jid=8369137) · [Find the hiring manager](https://warmada.com/job/asana-staff-product-designer-3f96617c-3328-4a03-b66a-8299d4460fbe?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=design) | Creative Director, Brand (Art) | Menlo Park, CA; New York, NY | Nov 25 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8346570?t=gh_src=&gh_jid=8346570) · [Find the hiring manager](https://warmada.com/job/robinhood-creative-director-brand-art-f4d3ba35-c905-4669-b70a-8d81941edf72?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=design) | Creative Director, Brand (Copy) | Menlo Park, CA; New York, NY | Nov 25 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8346575?t=gh_src=&gh_jid=8346575) · [Find the hiring manager](https://warmada.com/job/robinhood-creative-director-brand-copy-a7ca7805-ae81-4eee-8a9f-14fdd12d7584?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Peloton](https://warmada.com/companies/peloton?utm_source=github&utm_medium=list&utm_campaign=design) | Associate Creative Director, Design | New York, New York | Nov 23 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399937) · [Find the hiring manager](https://warmada.com/job/peloton-associate-creative-director-design-8111b08f-085e-48e5-a8fa-eefc251b5535?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Manifest OS](https://warmada.com/companies/manifest-os?utm_source=github&utm_medium=list&utm_campaign=design) | Product Designer | New York City | Nov 23 | [Apply](https://jobs.ashbyhq.com/manifest-os/ff60c443-7fe9-4d96-9e09-4107f1e09fb1) · [Find the hiring manager](https://warmada.com/job/manifest-os-product-designer-f20424a8-6f61-4c04-8661-bd58b58a9d05?utm_source=github&utm_medium=list&utm_campaign=design) |
 
 ## San Francisco (10)
 
@@ -49,12 +47,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Airbnb](https://warmada.com/companies/airbnb?utm_source=github&utm_medium=list&utm_campaign=design) | Creative Lead, Design | San Francisco, CA | Nov 26 | [Apply](https://careers.airbnb.com/positions/8360678?gh_jid=8360678) · [Find the hiring manager](https://warmada.com/job/airbnb-creative-lead-design-dfdfbd72-6b83-4775-a37d-e656a656a68a?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Discord](https://warmada.com/companies/discord?utm_source=github&utm_medium=list&utm_campaign=design) | Director of User Experience (UX) Research | San Francisco, CA | Nov 25 | [Apply](https://job-boards.greenhouse.io/discord/jobs/8871293002) · [Find the hiring manager](https://warmada.com/job/discord-director-of-user-experience-ux-research-73a5287a-d541-4b9e-a22e-bb2407fcbe2d?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [CoreWeave](https://warmada.com/companies/coreweave?utm_source=github&utm_medium=list&utm_campaign=design) | Staff Data Center Security Design Manager | Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA | Nov 24 | [Apply](https://coreweave.com/careers/job?4731749006&board=coreweave&gh_jid=4731749006) · [Find the hiring manager](https://warmada.com/job/coreweave-staff-data-center-security-design-manager-8be8cbe4-0c2a-468e-bbf5-8ce1bb94a373?utm_source=github&utm_medium=list&utm_campaign=design) |
-
-## Seattle (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Qualtrics](https://warmada.com/companies/qualtrics?utm_source=github&utm_medium=list&utm_campaign=design) | Sr Director, UX Design | Seattle, Washington, United States | Nov 23 | [Apply](https://www.qualtrics.com/careers/us/en/job/8403198?gh_jid=8403198) · [Find the hiring manager](https://warmada.com/job/qualtrics-sr-director-ux-design-45388fe7-89b3-427d-ad43-0a15a29b3e8f?utm_source=github&utm_medium=list&utm_campaign=design) |
 
 ## Boston (3)
 
@@ -77,12 +69,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Riot Games](https://warmada.com/companies/riot-games?utm_source=github&utm_medium=list&utm_campaign=design) | Marketing Creative Director III | Los Angeles, USA | Dec 2 | [Apply](https://www.riotgames.com/en/work-with-us/job/8400949?gh_jid=8400949) · [Find the hiring manager](https://warmada.com/job/riot-games-marketing-creative-director-iii-e4a99ca0-2def-476c-9d14-f0f77aa8b6c8?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=design) | Instructional Media Designer | Los Angeles, CA | Dec 2 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5488256008) · [Find the hiring manager](https://warmada.com/job/general-matter-instructional-media-designer-60c5c0cb-0ff4-4861-b27a-5a8a240e457b?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## Atlanta (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| New Relic | Senior Visual Designer (Brand &amp; Design Systems) | Atlanta, Georgia, USA | Dec 2 | [Apply](https://job-boards.greenhouse.io/newrelic/jobs/5498389008) · [Find the hiring manager](https://warmada.com/job/new-relic-senior-visual-designer-brand-and-design-systems-ee3fe6ba-a132-4e05-bf27-e2b0421942cb?utm_source=github&utm_medium=list&utm_campaign=design) |
-
 ## Dallas (2)
 
 | Company | Role | Location | Posted | Links |
@@ -90,7 +76,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Homebound](https://warmada.com/companies/homebound?utm_source=github&utm_medium=list&utm_campaign=design) | Interior Designer | Dallas, TX | Dec 2 | [Apply](https://jobs.ashbyhq.com/Homebound/d9f7596b-ac9d-4817-8119-6438ed6ea17a) · [Find the hiring manager](https://warmada.com/job/homebound-interior-designer-ec7b2b02-8711-444e-869f-4fcc7ad8d620?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=design) | Interior Designer - Entry Level | Dallas, TX | Nov 28 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) · [Find the hiring manager](https://warmada.com/job/cannondesign-interior-designer-entry-level-bd21672c-7fd1-4b0d-8b57-0178d8bfcc3f?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## Remote (10)
+## Remote (9)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -103,9 +89,8 @@ A bad listing? Email hello@warmada.com with the link.
 | [Coinbase](https://warmada.com/companies/coinbase?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer, Prediction Markets | Remote - USA | Nov 28 | [Apply](https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169) · [Find the hiring manager](https://warmada.com/job/coinbase-senior-product-designer-prediction-markets-36a6df2a-6410-4607-910e-cb1b7be4f93e?utm_source=github&utm_medium=list&utm_campaign=design) |
 | WellTheory | Senior Product Designer | Remote - US | Nov 25 | [Apply](https://jobs.ashbyhq.com/welltheory/37de8ad0-ef2a-4ed7-860c-e54ee15d2033) · [Find the hiring manager](https://warmada.com/job/welltheory-senior-product-designer-46762bdf-07a9-4d2a-ab03-6100c5221bc8?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Upstart](https://warmada.com/companies/upstart?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer, Growth | United States \| Remote | Nov 24 | [Apply](https://careers.upstart.com/jobs?gh_jid=8415529) · [Find the hiring manager](https://warmada.com/job/upstart-senior-product-designer-growth-cb66685b-7b56-44b4-827d-4e1c7a8ca081?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Rula](https://warmada.com/companies/rula?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer - Patient Matching | Remote - United States | Nov 23 | [Apply](https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f) · [Find the hiring manager](https://warmada.com/job/rula-senior-product-designer-patient-matching-c2f951c2-64b0-4018-a9a4-5ecf4ecbbdf5?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## Elsewhere in the US (10)
+## Elsewhere in the US (9)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -118,4 +103,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Red Ventures](https://warmada.com/companies/red-ventures?utm_source=github&utm_medium=list&utm_campaign=design) | CX Product Designer | Charlotte, NC | Dec 1 | [Apply](https://www.redventures.com/careers/positions/open?gh_jid=8430610) · [Find the hiring manager](https://warmada.com/job/red-ventures-cx-product-designer-1d07f211-ffb0-4555-bbcc-80ab26578a9f?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [OnBoard](https://warmada.com/companies/onboard?utm_source=github&utm_medium=list&utm_campaign=design) | Principal Product Designer | United States | Nov 24 | [Apply](https://job-boards.greenhouse.io/onboardmeetings/jobs/6270243004) · [Find the hiring manager](https://warmada.com/job/onboard-principal-product-designer-bb0d8b79-e6e0-4c5e-b5bb-ae6474ab1669?utm_source=github&utm_medium=list&utm_campaign=design) |
 | LTV | Email Designer | United States | Nov 24 | [Apply](https://jobs.ashbyhq.com/ltv/a6b310c8-db19-4014-8461-0c1e796da7de) · [Find the hiring manager](https://warmada.com/job/ltv-email-designer-a5b67aa2-0eb4-4f52-b059-d2a2ff7f4a92?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Qualtrics](https://warmada.com/companies/qualtrics?utm_source=github&utm_medium=list&utm_campaign=design) | Director, UX Design | Reston, Virginia, United States | Nov 23 | [Apply](https://www.qualtrics.com/careers/us/en/job/8402753?gh_jid=8402753) · [Find the hiring manager](https://warmada.com/job/qualtrics-director-ux-design-0f0db251-e578-4a08-a4ac-f086ebaa51ef?utm_source=github&utm_medium=list&utm_campaign=design) |
