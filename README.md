@@ -1,20 +1,19 @@
 # US Design Jobs
 
-Open design roles at US employers: 130 design roles at 98 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=design).** Last updated 2026-12-26.
+Open design roles at US employers: 131 design roles at 97 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=design).** Last updated 2026-12-27.
 
-All 130 are listed below. Browse the newest on [warmada.com/jobs/design](https://warmada.com/jobs/design?utm_source=github&utm_medium=list&utm_campaign=design).
+All 131 are listed below. Browse the newest on [warmada.com/jobs/design](https://warmada.com/jobs/design?utm_source=github&utm_medium=list&utm_campaign=design).
 
-**By city:** New York (30) · San Francisco (27) · Seattle (5) · Boston (1) · Austin (1) · Los Angeles (4) · Denver (1) · Washington, DC (1) · Houston (1) · Miami (2) · Remote (20) · Elsewhere in the US (37)
+**By city:** New York (29) · San Francisco (26) · Seattle (5) · Boston (2) · Austin (1) · Los Angeles (4) · Denver (1) · Washington, DC (1) · Houston (1) · Miami (2) · Remote (20) · Elsewhere in the US (39)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match design, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (30)
+## New York (29)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
-| [Clera](https://warmada.com/companies/clera?utm_source=github&utm_medium=list&utm_campaign=design) | Technical Designer, Children's Sportswear | New York, New York, United States | Dec 25 | [Apply](https://jobs.ashbyhq.com/Clera/5897b40b-3b7c-487c-bb5b-e9c421ccca36) · [Find the hiring manager](https://warmada.com/job/clera-technical-designer-children-s-sportswear-5926a103-e0a4-4390-a586-9089a5f74992?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Fluidstack](https://warmada.com/companies/fluidstack?utm_source=github&utm_medium=list&utm_campaign=design) | Design Manager, Development Engineering | Austin, TX; New York, NY; San Francisco, CA; U.S. Remote; Seattle, WA | Dec 24 | [Apply](https://jobs.ashbyhq.com/fluidstack/7f950d17-149d-4516-be47-ffdcc9fd9831) · [Find the hiring manager](https://warmada.com/job/fluidstack-design-manager-development-engineering-85589df4-fd5e-4212-8f6a-dcc497760696?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Standard Bots](https://warmada.com/companies/standard-bots?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Brand Designer | New York City, NY | Dec 23 | [Apply](https://jobs.ashbyhq.com/StandardBots/3ec4141c-1b85-462c-8dfd-661570185457) · [Find the hiring manager](https://warmada.com/job/standard-bots-senior-brand-designer-bff19362-0809-429f-981e-a6cbad3003bd?utm_source=github&utm_medium=list&utm_campaign=design) |
 | Strava | Senior Visual Design | New York, New York, United States | Dec 23 | [Apply](https://jobs.ashbyhq.com/Strava/d2ce7277-898b-4d01-9799-9d643d9eb3bb) · [Find the hiring manager](https://warmada.com/job/strava-senior-visual-design-2b3b49e7-fe45-407e-a1c8-7f8350365509?utm_source=github&utm_medium=list&utm_campaign=design) |
@@ -45,7 +44,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Tennr](https://warmada.com/companies/tennr?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer | New York City, New York, USA | Dec 14 | [Apply](https://jobs.ashbyhq.com/tennr/69603796-04be-4b5a-b05c-1ae8b23a2121) · [Find the hiring manager](https://warmada.com/job/tennr-senior-product-designer-b05d67dc-8298-499c-83b9-e2906c9dfcc5?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [The New York Times](https://warmada.com/companies/the-new-york-times?utm_source=github&utm_medium=list&utm_campaign=design) | Associate Creative Director, Marketing, Wirecutter | New York, NY | Dec 14 | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4763333005) · [Find the hiring manager](https://warmada.com/job/the-new-york-times-associate-creative-director-marketing-wirecutter-cf7bde1e-fe24-40c3-8233-e70078e466d7?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## San Francisco (27)
+## San Francisco (26)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -75,7 +74,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Salesforce](https://warmada.com/companies/salesforce?utm_source=github&utm_medium=list&utm_campaign=design) | Lead UI/UX Designer – Event Technology | California - San Francisco | Dec 15 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Lead-UI-UX-Designer---Event-Technology_JR369216) · [Find the hiring manager](https://warmada.com/job/salesforce-lead-ui-ux-designer-event-technology-6baba9f4-94ee-409a-9cf3-ed0f8f2949c1?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Harvey](https://warmada.com/companies/harvey?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer | San Francisco, California, USA | Dec 14 | [Apply](https://jobs.ashbyhq.com/harvey/c7e0635d-0b26-4f94-a6f7-023d03a3b4b2) · [Find the hiring manager](https://warmada.com/job/harvey-senior-product-designer-6c8a4d28-89b0-4c0b-b86b-d4281efb3cae?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Chime](https://warmada.com/companies/chime?utm_source=github&utm_medium=list&utm_campaign=design) | Principal User Researcher, Member Trust | San Francisco, CA, USA | Dec 14 | [Apply](https://boards.greenhouse.io/chime/jobs/8968641002?gh_jid=8968641002) · [Find the hiring manager](https://warmada.com/job/chime-principal-user-researcher-member-trust-b6fd772d-b81b-41d3-8f5d-69be8e0c8d6d?utm_source=github&utm_medium=list&utm_campaign=design) |
-| Mem0 | Product Designer | San Francisco Bay Area, California, United States | Dec 12 | [Apply](https://jobs.ashbyhq.com/mem0/454425e5-17aa-450f-ac3d-b7ebae8d8e5b) · [Find the hiring manager](https://warmada.com/job/mem0-product-designer-907f56b4-5299-4587-b4d1-826a7bc37c1d?utm_source=github&utm_medium=list&utm_campaign=design) |
 
 ## Seattle (5)
 
@@ -87,11 +85,12 @@ A bad listing? Email hello@warmada.com with the link.
 | [Anduril](https://warmada.com/companies/anduril?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer, Mission Autonomy | Seattle, Washington, United States | Dec 16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007) · [Find the hiring manager](https://warmada.com/job/anduril-senior-product-designer-mission-autonomy-cc3d4592-3b50-4f76-b892-6e66aa58f9d4?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Tin Can](https://warmada.com/companies/tin-can?utm_source=github&utm_medium=list&utm_campaign=design) | Growth Brand Designer | Seattle, Washington, United States | Dec 15 | [Apply](https://jobs.ashbyhq.com/tin-can/2d524dc6-077b-4f11-bd3b-748b4a3fc931) · [Find the hiring manager](https://warmada.com/job/tin-can-growth-brand-designer-914c19d5-20a3-4d27-b970-80b8a8816881?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## Boston (1)
+## Boston (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Perk](https://warmada.com/companies/perk?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer - Travel &amp; Spend | Boston, Massachusetts, United States | Dec 18 | [Apply](https://jobs.ashbyhq.com/Perk/62c4f21a-ae51-4c72-ab20-3d59c1ebe2ae) · [Find the hiring manager](https://warmada.com/job/perk-senior-product-designer-travel-and-spend-83d6f694-ecc5-4915-9583-b209d938f21e?utm_source=github&utm_medium=list&utm_campaign=design) |
+| [Anduril](https://warmada.com/companies/anduril?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer, Mission Autonomy | Boston, Massachusetts, United States | Dec 16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007) · [Find the hiring manager](https://warmada.com/job/anduril-senior-product-designer-mission-autonomy-6dcf449d-9350-414b-af07-29464ead7ea1?utm_source=github&utm_medium=list&utm_campaign=design) |
 
 ## Austin (1)
 
@@ -158,7 +157,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Superhuman](https://warmada.com/companies/superhuman?utm_source=github&utm_medium=list&utm_campaign=design) | Staff Brand Experience Designer | Remote - United States | Dec 15 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/d9ef04f0-edd6-49e7-8bc8-c061da5f84b3) · [Find the hiring manager](https://warmada.com/job/superhuman-staff-brand-experience-designer-329a69df-a8f8-4372-a6e3-5997a6eed8ea?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Ethos](https://warmada.com/companies/ethos?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Director, Product Design and Pricing Actuary | Remote US | Dec 15 | [Apply](https://job-boards.greenhouse.io/ethoslife/jobs/8976535002) · [Find the hiring manager](https://warmada.com/job/ethos-senior-director-product-design-and-pricing-actuary-f787733b-dc69-4201-8326-7103223922f3?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## Elsewhere in the US (37)
+## Elsewhere in the US (39)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -166,6 +165,8 @@ A bad listing? Email hello@warmada.com with the link.
 | [Condé Nast](https://warmada.com/companies/conde-nast?utm_source=github&utm_medium=list&utm_campaign=design) | Digital Designer, AD, BA, CNT Commerce Creative | 1 World Trade Center, New York, NY | Dec 24 | [Apply](https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/1-World-Trade-Center-New-York-NY/Digital-Designer--AD--BA--CNT-Commerce-Creative_R-25590-2) · [Find the hiring manager](https://warmada.com/job/conde-nast-digital-designer-ad-ba-cnt-commerce-creative-6aed9b79-f737-4de5-9e9c-4957f5c37445?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Condé Nast](https://warmada.com/companies/conde-nast?utm_source=github&utm_medium=list&utm_campaign=design) | Digital Designer, GQ/Wired | 1 World Trade Center, New York, NY | Dec 24 | [Apply](https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/1-World-Trade-Center-New-York-NY/Digital-Designer--GQ-Wired_R-25588-1) · [Find the hiring manager](https://warmada.com/job/conde-nast-digital-designer-gq-wired-9e0c4854-e5ed-4d4e-b305-39d49871d0a7?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Condé Nast](https://warmada.com/companies/conde-nast?utm_source=github&utm_medium=list&utm_campaign=design) | Digital Designer, Vogue | 1 World Trade Center, New York, NY | Dec 24 | [Apply](https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/1-World-Trade-Center-New-York-NY/Digital-Designer--Vogue_R-25589-2) · [Find the hiring manager](https://warmada.com/job/conde-nast-digital-designer-vogue-ba27189d-2ccd-4244-92bd-f20d8c2f46b7?utm_source=github&utm_medium=list&utm_campaign=design) |
+| [SpaceX](https://warmada.com/companies/spacex?utm_source=github&utm_medium=list&utm_campaign=design) | Sr. RFIC Layout Designer (RFIC Engineering) | Redmond, WA | Dec 23 | [Apply](https://boards.greenhouse.io/spacex/jobs/8997908002?gh_jid=8997908002) · [Find the hiring manager](https://warmada.com/job/spacex-sr-rfic-layout-designer-rfic-engineering-65c72357-6e23-43f6-aaa9-ae33ee74f224?utm_source=github&utm_medium=list&utm_campaign=design) |
+| [SpaceX](https://warmada.com/companies/spacex?utm_source=github&utm_medium=list&utm_campaign=design) | Sr. RFIC Layout Designer (RFIC Engineering) | Palo Alto, CA | Dec 23 | [Apply](https://boards.greenhouse.io/spacex/jobs/8997907002?gh_jid=8997907002) · [Find the hiring manager](https://warmada.com/job/spacex-sr-rfic-layout-designer-rfic-engineering-614822d5-eea8-45e7-b214-080afe46b8e4?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [SpaceX](https://warmada.com/companies/spacex?utm_source=github&utm_medium=list&utm_campaign=design) | Sr. RFIC Layout Designer (RFIC Engineering) | Irvine, CA | Dec 23 | [Apply](https://boards.greenhouse.io/spacex/jobs/8997902002?gh_jid=8997902002) · [Find the hiring manager](https://warmada.com/job/spacex-sr-rfic-layout-designer-rfic-engineering-660c6bea-07a3-4e28-b51b-0fdd7159bc57?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Anduril](https://warmada.com/companies/anduril?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer | Costa Mesa, California, United States | Dec 22 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5329163007?gh_jid=5329163007) · [Find the hiring manager](https://warmada.com/job/anduril-senior-product-designer-d5037197-13a7-4c29-b1f2-4a7fddde96fc?utm_source=github&utm_medium=list&utm_campaign=design) |
 | LPA, Inc. | Entry Level Architecture Designer | San Jose, CA | Dec 22 | [Apply](https://jobs.ashbyhq.com/lpadesignstudios/2f62f49d-ee73-4762-9035-8187f11e39a0) · [Find the hiring manager](https://warmada.com/job/lpa-inc-entry-level-architecture-designer-c7552fe8-88d8-4c33-a452-8febc15945c9?utm_source=github&utm_medium=list&utm_campaign=design) |
