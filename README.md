@@ -1,10 +1,10 @@
 # US Design Jobs
 
-Open design roles at US employers: 82 design roles at 63 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=design).** Last updated 2027-01-01.
+Open design roles at US employers: 74 design roles at 56 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=design).** Last updated 2027-01-02.
 
-All 82 are listed below. Browse the newest on [warmada.com/jobs/design](https://warmada.com/jobs/design?utm_source=github&utm_medium=list&utm_campaign=design).
+All 74 are listed below. Browse the newest on [warmada.com/jobs/design](https://warmada.com/jobs/design?utm_source=github&utm_medium=list&utm_campaign=design).
 
-**By city:** New York (16) · San Francisco (12) · Seattle (2) · Los Angeles (1) · Denver (1) · Washington, DC (1) · Miami (3) · San Diego (1) · Remote (12) · Elsewhere in the US (33)
+**By city:** New York (16) · San Francisco (10) · Seattle (2) · Los Angeles (1) · Miami (3) · San Diego (1) · Remote (12) · Elsewhere in the US (29)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match design, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -14,7 +14,9 @@ A bad listing? Email hello@warmada.com with the link.
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
-| [Kaizen](https://warmada.com/companies/kaizen?utm_source=github&utm_medium=list&utm_campaign=design) | Brand Designer | New York, NY | Dec 30 | [Apply](https://jobs.ashbyhq.com/kaizenlabs/6dbcd415-9cf2-4af5-b2bc-326cf6a3de8d) · [Find the hiring manager](https://warmada.com/job/kaizen-brand-designer-22294fb3-8c16-4ca8-9c44-47328abd2e16?utm_source=github&utm_medium=list&utm_campaign=design) |
+| [Block](https://warmada.com/companies/block?utm_source=github&utm_medium=list&utm_campaign=design) | Creative Director, Block | New York, NY, United States of America | Jan 2 | [Apply](http://block.xyz/careers/jobs/5522132008?gh_jid=5522132008) · [Find the hiring manager](https://warmada.com/job/block-creative-director-block-42614303-85f5-46c3-9d50-e22a8f5a9cea?utm_source=github&utm_medium=list&utm_campaign=design) |
+| [EliseAI](https://warmada.com/companies/eliseai?utm_source=github&utm_medium=list&utm_campaign=design) | Instructional Designer | New York, NY, United States | Jan 1 | [Apply](https://jobs.ashbyhq.com/EliseAI/d68dcdb8-cc7f-4cf7-8258-e2e09122130f) · [Find the hiring manager](https://warmada.com/job/eliseai-instructional-designer-f728bad3-cdd8-4886-8968-f16ec638edd8?utm_source=github&utm_medium=list&utm_campaign=design) |
+| Kaizen | Brand Designer | New York, NY | Dec 30 | [Apply](https://jobs.ashbyhq.com/kaizenlabs/6dbcd415-9cf2-4af5-b2bc-326cf6a3de8d) · [Find the hiring manager](https://warmada.com/job/kaizen-brand-designer-22294fb3-8c16-4ca8-9c44-47328abd2e16?utm_source=github&utm_medium=list&utm_campaign=design) |
 | Orchestra | Executive Creative Director, Public Affairs | New York, N.Y. | Dec 29 | [Apply](https://job-boards.greenhouse.io/orchestra/jobs/8999199002) · [Find the hiring manager](https://warmada.com/job/orchestra-executive-creative-director-public-affairs-32f14fac-b3ef-4b01-ad70-bfc50f462207?utm_source=github&utm_medium=list&utm_campaign=design) |
 | Nivoda | Staff product designer | NYC, New York, United States | Dec 28 | [Apply](https://jobs.ashbyhq.com/Nivoda/1eb0ccca-6cec-40d0-9263-2f0994bf0e95) · [Find the hiring manager](https://warmada.com/job/nivoda-staff-product-designer-6cc425c7-6870-4d6c-ac8d-f1782f037a6c?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Fluidstack](https://warmada.com/companies/fluidstack?utm_source=github&utm_medium=list&utm_campaign=design) | Design Manager, Development Engineering | Austin, TX; New York, NY; San Francisco, CA; U.S. Remote; Seattle, WA | Dec 24 | [Apply](https://jobs.ashbyhq.com/fluidstack/7f950d17-149d-4516-be47-ffdcc9fd9831) · [Find the hiring manager](https://warmada.com/job/fluidstack-design-manager-development-engineering-85589df4-fd5e-4212-8f6a-dcc497760696?utm_source=github&utm_medium=list&utm_campaign=design) |
@@ -28,10 +30,8 @@ A bad listing? Email hello@warmada.com with the link.
 | [DoorDash](https://warmada.com/companies/doordash?utm_source=github&utm_medium=list&utm_campaign=design) | Director, Design — Merchant Growth &amp; Agentic Experiences | New York City, NY; San Francisco, CA; Seattle, WA | Dec 21 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8506709) · [Find the hiring manager](https://warmada.com/job/doordash-director-design-merchant-growth-and-agentic-experiences-27983d8b-49df-47b0-8cf3-1b617dad1273?utm_source=github&utm_medium=list&utm_campaign=design) |
 | Mirage | UX Researcher (contract) | Union Square, New York City | Dec 21 | [Apply](https://jobs.ashbyhq.com/mirage/0b07dec9-e056-46b7-84e0-4fe7d6f5f010) · [Find the hiring manager](https://warmada.com/job/mirage-ux-researcher-contract-6676cd9c-968e-4a36-b1aa-1813e6030e54?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Oscar Health](https://warmada.com/companies/oscar-health?utm_source=github&utm_medium=list&utm_campaign=design) | Product Design Intern | New York, New York, United States | Dec 21 | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484120) · [Find the hiring manager](https://warmada.com/job/oscar-health-product-design-intern-c1e3c6be-7f7c-4fd9-ab05-47f4c585f7eb?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Kaizen](https://warmada.com/companies/kaizen?utm_source=github&utm_medium=list&utm_campaign=design) | Product Design Lead, Delivery | New York, NY | Dec 18 | [Apply](https://jobs.ashbyhq.com/kaizenlabs/4130fe31-552a-4f01-8fc1-718709a9e859) · [Find the hiring manager](https://warmada.com/job/kaizen-product-design-lead-delivery-398914a3-68c2-4d75-a5e2-4ac2c1f3dbcf?utm_source=github&utm_medium=list&utm_campaign=design) |
-| Artsy and Artnet | Associate Director, Product Design | New York, New York, United States; London, London, United Kingdom | Dec 18 | [Apply](https://jobs.ashbyhq.com/artsy/4b441bc9-b2fd-42cd-8e11-16734265f9cc) · [Find the hiring manager](https://warmada.com/job/artsy-and-artnet-associate-director-product-design-07cd194e-9d01-4f62-a3f6-5b2864281d59?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## San Francisco (12)
+## San Francisco (10)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -45,8 +45,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Plaid](https://warmada.com/companies/plaid?utm_source=github&utm_medium=list&utm_campaign=design) | Brand Design Program Manager | San Francisco, California, United States | Dec 22 | [Apply](https://jobs.ashbyhq.com/plaid/0acad5ee-5caf-443a-abd3-3529b1e4692a) · [Find the hiring manager](https://warmada.com/job/plaid-brand-design-program-manager-17298641-3ae7-4e7e-843b-e07a880a5fe7?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Edison Scientific](https://warmada.com/companies/edison-scientific?utm_source=github&utm_medium=list&utm_campaign=design) | Member of Technical Staff, Product Designer | San Francisco, California, United States | Dec 22 | [Apply](https://jobs.ashbyhq.com/Edison%20Scientific/3f30448e-5659-4d35-83f3-f338b6dddfbc) · [Find the hiring manager](https://warmada.com/job/edison-scientific-member-of-technical-staff-product-designer-229eb399-623f-4304-b6cf-942e4f58774d?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [DoorDash](https://warmada.com/companies/doordash?utm_source=github&utm_medium=list&utm_campaign=design) | Industrial Designer (Hardware &amp; Prototyping) - DoorDash Air | San Francisco, CA | Dec 21 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8506801) · [Find the hiring manager](https://warmada.com/job/doordash-industrial-designer-hardware-and-prototyping-doordash-air-916f230b-67b0-45de-b0d3-8b59f0f28f65?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Salesforce](https://warmada.com/companies/salesforce?utm_source=github&utm_medium=list&utm_campaign=design) | Principal Content Designer, Agent Experiences | California - San Francisco | Dec 19 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Content-Designer--Agent-Experiences_JR372837) · [Find the hiring manager](https://warmada.com/job/salesforce-principal-content-designer-agent-experiences-d375585d-9bfb-47a1-bc36-a37c3cf05a0c?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Hinge Health](https://warmada.com/companies/hinge-health?utm_source=github&utm_medium=list&utm_campaign=design) | Lead Motion Designer | San Francisco, California, US | Dec 18 | [Apply](https://jobs.ashbyhq.com/hinge-health/6ef13733-af8f-4696-9a39-7042d9804f7d) · [Find the hiring manager](https://warmada.com/job/hinge-health-lead-motion-designer-3705b67f-10bb-4b75-be3d-1f53a85953e3?utm_source=github&utm_medium=list&utm_campaign=design) |
 
 ## Seattle (2)
 
@@ -60,18 +58,6 @@ A bad listing? Email hello@warmada.com with the link.
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Altruist](https://warmada.com/companies/altruist?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer | Los Angeles, CA | Dec 29 | [Apply](https://altruist.com/join-altruist/6271566004?gh_jid=6271566004) · [Find the hiring manager](https://warmada.com/job/altruist-senior-product-designer-bd260a1a-c0e4-469a-a600-844a2f9906ab?utm_source=github&utm_medium=list&utm_campaign=design) |
-
-## Denver (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Benesch](https://warmada.com/companies/benesch?utm_source=github&utm_medium=list&utm_campaign=design) | Traffic Designer I | Denver, CO; Johnstown, CO | Dec 18 | [Apply](https://www.benesch.com/job-openings/5302567007?gh_jid=5302567007) · [Find the hiring manager](https://warmada.com/job/benesch-traffic-designer-i-1b617e49-7546-42d9-87aa-12ae116a69f5?utm_source=github&utm_medium=list&utm_campaign=design) |
-
-## Washington, DC (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Think of Us](https://warmada.com/companies/think-of-us?utm_source=github&utm_medium=list&utm_campaign=design) | UI/UX Designer | Washington, DC | Dec 18 | [Apply](https://thinkofus.org/who-we-are/careers/job-position?gh_jid=4736183006) · [Find the hiring manager](https://warmada.com/job/think-of-us-ui-ux-designer-866973e6-a7c7-4262-9c29-f9245215ee83?utm_source=github&utm_medium=list&utm_campaign=design) |
 
 ## Miami (3)
 
@@ -104,7 +90,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [BJAK](https://warmada.com/companies/bjak?utm_source=github&utm_medium=list&utm_campaign=design) | Mobile UI Designer | United States | Dec 21 | [Apply](https://jobs.ashbyhq.com/bjakcareer/d1621d5e-e36d-4f88-b476-f42453a51b4e) · [Find the hiring manager](https://warmada.com/job/bjak-mobile-ui-designer-f51de782-35d2-438b-8a65-88a58407e1f6?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [BJAK](https://warmada.com/companies/bjak?utm_source=github&utm_medium=list&utm_campaign=design) | Lead Brand Designer | United States | Dec 21 | [Apply](https://jobs.ashbyhq.com/bjakcareer/952b898c-cd85-426a-9c7d-e78b90d3630e) · [Find the hiring manager](https://warmada.com/job/bjak-lead-brand-designer-7482185e-ab67-4fef-8ebe-21e1f14730d1?utm_source=github&utm_medium=list&utm_campaign=design) |
 
-## Elsewhere in the US (33)
+## Elsewhere in the US (29)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -137,7 +123,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Saronic Technologies](https://warmada.com/companies/saronic-technologies?utm_source=github&utm_medium=list&utm_campaign=design) | Marine Designer – Ships (Associate - Principal) | New Orleans, LA; Brownsville, TX | Dec 21 | [Apply](https://jobs.ashbyhq.com/saronic/1ed815bf-bbfe-4acb-9e86-dc4d0f4b3047) · [Find the hiring manager](https://warmada.com/job/saronic-technologies-marine-designer-ships-associate-principal-f0ad87e2-210a-4efe-9932-b705883fde2e?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [BILL](https://warmada.com/companies/bill?utm_source=github&utm_medium=list&utm_campaign=design) | Staff Graphic Designer | United States | Dec 21 | [Apply](https://www.bill.com/job?6301352004&gh_jid=6301352004) · [Find the hiring manager](https://warmada.com/job/bill-staff-graphic-designer-2d812693-eb9c-4800-a0bb-7a7f43b80557?utm_source=github&utm_medium=list&utm_campaign=design) |
 | [Zoox](https://warmada.com/companies/zoox?utm_source=github&utm_medium=list&utm_campaign=design) | Design Manager | Foster City, CA | Dec 21 | [Apply](https://jobs.lever.co/zoox/29cc39d1-823c-4789-a1ab-2d18e6f072fa) · [Find the hiring manager](https://warmada.com/job/zoox-design-manager-b48cd315-2302-40ae-bd65-f1425e694c95?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Capital One](https://warmada.com/companies/capital-one?utm_source=github&utm_medium=list&utm_campaign=design) | Principal Associate, Product Designer | Plano, TX | Dec 19 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Principal-Associate--Product-Designer_R1002332) · [Find the hiring manager](https://warmada.com/job/capital-one-principal-associate-product-designer-e89c503b-2893-47e9-a8af-d86f25ea4149?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [Workday](https://warmada.com/companies/workday?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Product Designer - C1.ai | USA, OR, Portland | Dec 19 | [Apply](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-OR-Portland/Senior-Product-Designer---C1ai_JR-0112684) · [Find the hiring manager](https://warmada.com/job/workday-senior-product-designer-c1-ai-75943adc-028e-46f3-99c2-003dcf7d772b?utm_source=github&utm_medium=list&utm_campaign=design) |
-| [BILL](https://warmada.com/companies/bill?utm_source=github&utm_medium=list&utm_campaign=design) | Senior Staff Graphic Designer | United States | Dec 18 | [Apply](https://www.bill.com/job?6210278004&gh_jid=6210278004) · [Find the hiring manager](https://warmada.com/job/bill-senior-staff-graphic-designer-8b3eda10-b4e3-4e1a-96f3-3df861982d3e?utm_source=github&utm_medium=list&utm_campaign=design) |
-| Edmentum | Principal Learning Designer, Learner Variability and Accessibility | United States | Dec 18 | [Apply](https://job-boards.greenhouse.io/edmentum/jobs/6301445004) · [Find the hiring manager](https://warmada.com/job/edmentum-principal-learning-designer-learner-variability-and-accessibility-2dfeebde-f52e-478d-a6f3-49683cb574b9?utm_source=github&utm_medium=list&utm_campaign=design) |
